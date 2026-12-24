@@ -72,7 +72,7 @@ Depuis un contrat, consultez les relevés et les justificatifs de chaque périod
 
 Mentionnez l’assistant dans un groupe WeCom associé ou citez une alerte en privé. L’IA tient compte de la conversation pour identifier l’équipement et rechercher les mesures et tickets autorisés. En cas de noms identiques, elle demande un lieu ou un identifiant.
 
-AOS prend en charge Claude, OpenAI et DeepSeek. Les administrateurs choisissent un modèle principal et un modèle de secours par tâche. Les groupes et les messages directs WeCom disposent de réglages distincts. AOS enregistre les API principale et de secours, les modèles et le niveau de raisonnement dès leur sélection. Les administrateurs peuvent consulter les appels et les jetons consommés sur 30 jours par module et par usage. [Fonctionnement du relais →](docs/operations.fr.md#ai)
+AOS prend en charge Claude, OpenAI et DeepSeek. Les administrateurs choisissent un modèle principal et un modèle de secours par tâche. Les groupes et les messages directs WeCom disposent de réglages distincts. AOS enregistre les API principale et de secours, les modèles et le niveau de raisonnement dès leur sélection. Les administrateurs peuvent consulter les appels et les jetons consommés sur 30 jours par module et par usage. Vous pouvez coller une configuration New API. [Fonctionnement du relais →](docs/operations.fr.md#ai)
 
 > **Opérateur**　Combien de temps le terminal du bâtiment Est a-t-il été hors ligne ?<br>
 > **Assistant**　24 minutes. Coupure à 09:12 et retour à 09:36.<br>

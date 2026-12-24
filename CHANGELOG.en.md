@@ -16,6 +16,8 @@ The monitor separates business requests, manual tests and recovery checks. Each 
 
 AOS supports Claude, OpenAI and DeepSeek. Administrators can select primary and backup models for each task, with separate settings for WeCom groups and direct messages.
 
+Paste a trusted New API configuration to complete the chat endpoint and load the model list. Selecting a model saves a new connection without changing existing primary or backup assignments.
+
 Check the full HTTPS endpoint to see its status and latency without sending a key. Search the provider’s model list and send a short test request to verify model access. Complete settings save automatically. Incomplete new connections stay on the current page.
 
 ### [AOS · Alerts and tickets](docs/operations.en.md#recovery)

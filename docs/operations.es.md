@@ -93,6 +93,8 @@ Tras la confirmación, AOS vuelve a comprobar la identidad, el equipo afectado y
 
 AOS admite Claude, OpenAI y DeepSeek. Los administradores pueden elegir un modelo principal y otro de respaldo para cada tarea y configurar por separado los grupos y los mensajes directos de WeCom.
 
+Pega una configuración de New API de confianza para completar la dirección del chat y obtener la lista de modelos. Al seleccionar un modelo se guarda una conexión nueva sin cambiar las asignaciones principales ni las de respaldo.
+
 Comprueba la dirección HTTPS completa para ver el estado y la latencia sin enviar la clave. Busca un modelo en la lista del proveedor y envía una solicitud breve para verificar el acceso. La configuración se guarda al completarla. Los datos pendientes se conservan solo en la página actual.
 
 AOS guarda las API principal y de respaldo, los modelos y el nivel de razonamiento al seleccionarlos. Los administradores pueden consultar las solicitudes y el consumo de tokens de los últimos 30 días por módulo y finalidad.

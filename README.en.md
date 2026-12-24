@@ -72,7 +72,7 @@ Start with a contract to see each bill and payment record, or follow a receipt b
 
 Mention the assistant in a linked WeCom group or quote an alarm in a private chat. The AI uses context to identify the device and fetch authorized readings and tickets. If names overlap, it asks for a location or ID.
 
-AOS supports Claude, OpenAI and DeepSeek. Administrators can select primary and backup models for each task, with separate settings for WeCom groups and direct messages. AOS saves primary and backup APIs, models and reasoning settings as you select them. Administrators can review 30 days of requests and token use by module and purpose. [How failover works →](docs/operations.en.md#ai)
+AOS supports Claude, OpenAI and DeepSeek. Administrators can select primary and backup models for each task, with separate settings for WeCom groups and direct messages. AOS saves primary and backup APIs, models and reasoning settings as you select them. Administrators can review 30 days of requests and token use by module and purpose. You can paste a New API configuration. [How failover works →](docs/operations.en.md#ai)
 
 > **Operator**　How long was the east building’s ONU offline?<br>
 > **Assistant**　24 minutes. It went down at 09:12 and recovered at 09:36.<br>

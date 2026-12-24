@@ -72,7 +72,7 @@ Desde un contrato se puede consultar cada periodo y sus justificantes. También 
 
 Menciona al asistente en un grupo de WeCom vinculado o cita una alarma en privado. La IA interpreta el contexto y busca mediciones y órdenes según tus permisos. Si varios equipos comparten nombre, pide una ubicación o un identificador.
 
-AOS admite Claude, OpenAI y DeepSeek. Los administradores pueden elegir un modelo principal y otro de respaldo para cada tarea y configurar por separado los grupos y los mensajes directos de WeCom. AOS guarda las API principal y de respaldo, los modelos y el nivel de razonamiento al seleccionarlos. Los administradores pueden consultar las solicitudes y el consumo de tokens de los últimos 30 días por módulo y finalidad. [Cómo funciona el respaldo →](docs/operations.es.md#ai)
+AOS admite Claude, OpenAI y DeepSeek. Los administradores pueden elegir un modelo principal y otro de respaldo para cada tarea y configurar por separado los grupos y los mensajes directos de WeCom. AOS guarda las API principal y de respaldo, los modelos y el nivel de razonamiento al seleccionarlos. Los administradores pueden consultar las solicitudes y el consumo de tokens de los últimos 30 días por módulo y finalidad. Se puede pegar la configuración de New API. [Cómo funciona el respaldo →](docs/operations.es.md#ai)
 
 > **Operador**　¿Cuánto tiempo estuvo desconectada la ONU del edificio este?<br>
 > **Asistente**　24 minutos. Perdió la conexión a las 09:12 y la recuperó a las 09:36.<br>
