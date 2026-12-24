@@ -6,11 +6,17 @@
 
 ## 2026-12-25
 
+### [AOS · Autosave and usage monitoring](docs/operations.en.md#ai)
+
+AOS saves primary and backup APIs, models and reasoning settings as you select them. Administrators can review 30 days of requests and token use by module and purpose.
+
+The monitor separates business requests, manual tests and recovery checks. Each entry shows the module, purpose, provider, model, latency and result. Missing input or output token counts are marked as unavailable. Records exclude prompts, replies and keys.
+
 ### [AOS · Choose AI models by task](docs/operations.en.md#ai)
 
 AOS supports Claude, OpenAI and DeepSeek. Administrators can select primary and backup models for each task, with separate settings for WeCom groups and direct messages.
 
-When you add an API, AOS retrieves the provider’s model list. Search for a model and send a short test request to check the result and latency before saving. Select which tasks may use the API, then assign it as primary or backup. Tests leave live routing unchanged.
+Check the full HTTPS endpoint to see its status and latency without sending a key. Search the provider’s model list and send a short test request to verify model access. Complete settings save automatically. Incomplete new connections stay on the current page.
 
 ### [AOS · Alerts and tickets](docs/operations.en.md#recovery)
 

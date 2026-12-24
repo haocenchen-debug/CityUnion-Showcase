@@ -93,7 +93,11 @@ Après confirmation, AOS vérifie à nouveau l’identité de la personne, l’�
 
 AOS prend en charge Claude, OpenAI et DeepSeek. Les administrateurs choisissent un modèle principal et un modèle de secours par tâche. Les groupes et les messages directs WeCom disposent de réglages distincts.
 
-Lors de l’ajout d’une API, AOS récupère la liste des modèles du fournisseur. Recherchez un modèle et lancez un bref essai pour vérifier le résultat et la latence avant d’enregistrer. Sélectionnez les tâches autorisées puis affectez l’API au rôle principal ou de secours. L’essai ne modifie pas les réglages actifs.
+Testez l’adresse HTTPS complète pour vérifier la réponse et la latence sans envoyer de clé. Recherchez un modèle dans la liste du fournisseur et envoyez une courte requête pour vérifier vos droits. Les réglages complets sont enregistrés automatiquement. Les brouillons restent sur la page en cours.
+
+AOS enregistre les API principale et de secours, les modèles et le niveau de raisonnement dès leur sélection. Les administrateurs peuvent consulter les appels et les jetons consommés sur 30 jours par module et par usage.
+
+Le suivi distingue les requêtes métier, les tests manuels et les contrôles de reprise. Chaque ligne indique le module, l’usage, le fournisseur, le modèle, la latence et le résultat. Les nombres de jetons en entrée et en sortie manquants sont signalés comme indisponibles. Les questions, réponses et clés ne sont pas enregistrées.
 
 Par exemple, DeepSeek Flash peut prendre le relais pour vérifier le rétablissement du service associé à un ticket. En cas de panne, AOS essaie le modèle de secours dans le temps restant, vérifie le service principal chaque minute et y revient dès son rétablissement. Le nombre d’échecs et l’historique des bascules sont consultables. Les accès, les preuves requises et les droits de validation restent inchangés.
 

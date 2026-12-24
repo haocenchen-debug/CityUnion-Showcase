@@ -6,11 +6,17 @@
 
 ## 2026-12-25
 
+### [AOS · Guardado automático y seguimiento del uso](docs/operations.es.md#ai)
+
+AOS guarda las API principal y de respaldo, los modelos y el nivel de razonamiento al seleccionarlos. Los administradores pueden consultar las solicitudes y el consumo de tokens de los últimos 30 días por módulo y finalidad.
+
+El panel separa las solicitudes de trabajo, las pruebas manuales y las comprobaciones de recuperación. Cada registro muestra el módulo, la finalidad, el proveedor, el modelo, la latencia y el resultado. Si faltan datos de tokens de entrada o salida, se indica que no están disponibles. Se excluyen las consultas, las respuestas y las claves.
+
 ### [AOS · Elegir modelos de IA por tarea](docs/operations.es.md#ai)
 
 AOS admite Claude, OpenAI y DeepSeek. Los administradores pueden elegir un modelo principal y otro de respaldo para cada tarea y configurar por separado los grupos y los mensajes directos de WeCom.
 
-Al añadir una API, AOS obtiene la lista de modelos del proveedor. Busca un modelo y envía una solicitud breve de prueba para comprobar el resultado y la latencia antes de guardar. Elige las tareas autorizadas y asigna la API como principal o de respaldo. La prueba no cambia la configuración activa.
+Comprueba la dirección HTTPS completa para ver el estado y la latencia sin enviar la clave. Busca un modelo en la lista del proveedor y envía una solicitud breve para verificar el acceso. La configuración se guarda al completarla. Los datos pendientes se conservan solo en la página actual.
 
 ### [AOS · Alertas y órdenes de trabajo](docs/operations.es.md#recovery)
 
