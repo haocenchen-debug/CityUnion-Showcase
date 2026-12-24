@@ -9,7 +9,8 @@
 <p align="center">
   <a href="docs/operations.fr.md">De l’alerte au règlement de l’intervention</a> ·
   <a href="docs/projects.fr.md">Du contrat à l’encaissement</a> ·
-  <a href="https://www.cityunion.link/platform/">Site du produit</a>
+  <a href="CHANGELOG.fr.md">Historique des mises à jour</a> ·
+  <a href="https://www.cityunion.link/platform/fr/">Site du produit</a>
 </p>
 
 Lorsqu’un campus perd sa connexion, l’opérateur cherche la liaison touchée et l’équipe de terrain doit savoir où intervenir. Au renouvellement du contrat, le chef de projet a besoin de la date d’échéance, des documents de livraison et du solde à recouvrer. **CityUnion** regroupe ces informations pour les équipes chargées des lignes dédiées et des réseaux de campus ou d’entreprise.
@@ -17,6 +18,12 @@ Lorsqu’un campus perd sa connexion, l’opérateur cherche la liaison touchée
 ![Topologie AOS avec commutateurs, VLAN et débits dans les deux sens](assets/aos-wall.png)
 
 *Sélectionnez une liaison pour comparer ses extrémités. Les scénarios et les captures utilisent des données fictives.*
+
+## L’ONU est de nouveau en ligne. Faut-il encore se déplacer ?
+
+Dès que le rétablissement est confirmé pour la même panne, AOS annule les interventions que personne n’a acceptées et consigne le motif. Si une personne a accepté la mission sans avoir encore remis son rapport, AOS lui demande confirmation.
+
+[Voir les conditions d’annulation et un exemple de notification →](docs/operations.fr.md#recovery)
 
 ## Fonctions par domaine
 
@@ -64,6 +71,8 @@ Depuis un contrat, consultez les relevés et les justificatifs de chaque périod
 | <a href="assets/dispatch.png"><img src="assets/dispatch.png" alt="Panne optique dans la file commune" width="220"></a> | <a href="assets/field.png"><img src="assets/field.png" alt="Photos géolocalisées et fournitures" width="220"></a> | <a href="assets/cnl-projects.png"><img src="assets/cnl-projects.png" alt="Liste de projets du mini-programme" width="220"></a> |
 
 Mentionnez l’assistant dans un groupe WeCom associé ou citez une alerte en privé. L’IA tient compte de la conversation pour identifier l’équipement et rechercher les mesures et tickets autorisés. En cas de noms identiques, elle demande un lieu ou un identifiant.
+
+AOS utilise DeepSeek Flash en cas d’indisponibilité du modèle principal et revient à celui-ci dès son rétablissement. Les droits de consultation et de validation restent inchangés. [Fonctionnement du relais →](docs/operations.fr.md#ai)
 
 > **Opérateur**　Combien de temps le terminal du bâtiment Est a-t-il été hors ligne ?<br>
 > **Assistant**　24 minutes. Coupure à 09:12 et retour à 09:36.<br>

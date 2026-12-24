@@ -1,0 +1,33 @@
+[简体中文](CHANGELOG.md) · [繁體中文](CHANGELOG.zh-TW.md) · [English](CHANGELOG.en.md) · [日本語](CHANGELOG.ja.md) · [한국어](CHANGELOG.ko.md) · **Español** · [Français](CHANGELOG.fr.md)
+
+[← Inicio](README.es.md)　·　[Ejemplo de reparación](docs/operations.es.md)
+
+# CityUnion · Novedades del producto
+
+## 2026-12-25
+
+### [AOS · Alertas y órdenes de trabajo](docs/operations.es.md#recovery)
+
+La alerta muestra la descripción de la ONU o, si falta, el nombre del equipo. Los eventos del dispositivo permiten distinguir un corte de alimentación de una pérdida de señal óptica. La pérdida de señal por sí sola no demuestra una rotura de fibra. Si faltan pruebas, la causa queda pendiente de comprobación.
+
+Por ejemplo, el equipo registró la caída a las 09:12 y la recuperación a las 09:36. El corte duró **24 minutos**. Si el sondeo detectó el fallo a las 09:13 y confirmó la recuperación a las 09:38, entre ambas comprobaciones pasaron **25 minutos**. Si falta uno de los dos eventos del equipo, la duración real queda sin verificar.
+
+Cuando se confirma la recuperación de la misma avería, AOS cancela las órdenes aún no aceptadas y registra el motivo. Si alguien ya aceptó la orden pero aún no entregó el informe, AOS pide su confirmación.
+
+Tras la confirmación, AOS vuelve a comprobar la identidad, el equipo afectado y la última muestra. Si la avería se repite o el equipo cambia, no hay cancelación automática. Una orden cancelada no genera gastos de mano de obra pendientes de liquidación.
+
+### [AOS · Centro de IA · WeCom](docs/operations.es.md#ai)
+
+El respaldo cubre las consultas sobre módulos, el reconocimiento de placas, las sugerencias de nombres de ONU y puertos de conmutadores, el análisis de averías y la verificación de la recuperación. En WeCom incluye la interpretación de preguntas, la selección de consultas de solo lectura, las respuestas y la revisión de informes de campo.
+
+En WeCom se puede citar una alerta tanto en grupos como en mensajes directos. Si el modelo principal agota el tiempo de espera, alcanza un límite de solicitudes o falla, AOS intenta usar DeepSeek Flash en el tiempo restante. Comprueba el modelo principal cada minuto y vuelve a él cuando se recupera. Se respetan los dictámenes válidos de avería persistente o resultado no concluyente. Los permisos, la verificación de pruebas y las aprobaciones siguen vigentes.
+
+## 2026-12-24
+
+### AOS · Supervisión y recogida de datos
+
+El panel solicita datos al abrirlo y al volver a la pestaña. Se actualiza cada 15 segundos mientras está visible. Se ha optimizado el dibujo de los enlaces animados y la barra lateral. El sondeo de OLT reintenta con pausas los fallos transitorios. Las discrepancias de identidad o permisos requieren revisión.
+
+### [CityUnion · Novedades del producto](https://www.cityunion.link/platform/es/)
+
+Las guías del producto y los diagramas de operaciones y gestión de proyectos están disponibles en siete idiomas.

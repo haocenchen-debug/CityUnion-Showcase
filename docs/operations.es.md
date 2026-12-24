@@ -1,6 +1,6 @@
 [简体中文](operations.md) · [繁體中文](operations.zh-TW.md) · [English](operations.en.md) · [日本語](operations.ja.md) · [한국어](operations.ko.md) · **Español** · [Français](operations.fr.md)
 
-[← Inicio](../README.es.md)　·　[Del contrato al cobro](projects.es.md)
+[← Inicio](../README.es.md)　·　[Del contrato al cobro](projects.es.md)　·　[Historial de cambios](../CHANGELOG.es.md)
 
 # Reparación de un enlace de fibra en un campus
 
@@ -57,6 +57,43 @@ La ONU se recupera a las 09:36 y la cuadrilla envía el informe a las 09:37. AOS
 | Solo se ve la OLT, la muestra ha caducado o ha cambiado el equipo | Solicitar revisión manual. |
 
 El corte duró **24 minutos**. Las 09:38 marcan la comprobación. La conexión volvió a las 09:36.
+
+<a name="recovery"></a>
+
+## Cómo interpretar el aviso de recuperación
+
+La alerta muestra la descripción de la ONU o, si falta, el nombre del equipo. Los eventos del dispositivo permiten distinguir un corte de alimentación de una pérdida de señal óptica. La pérdida de señal por sí sola no demuestra una rotura de fibra. Si faltan pruebas, la causa queda pendiente de comprobación.
+
+Por ejemplo, el equipo registró la caída a las 09:12 y la recuperación a las 09:36. El corte duró **24 minutos**. Si el sondeo detectó el fallo a las 09:13 y confirmó la recuperación a las 09:38, entre ambas comprobaciones pasaron **25 minutos**. Si falta uno de los dos eventos del equipo, la duración real queda sin verificar.
+
+## Si el servicio vuelve antes de enviar el informe
+
+- **Sin crear** → Cerrar la propuesta
+- **Sin aceptar** → Cancelar, registrar el motivo y avisar
+- **Aceptada, sin informe** → Pedir confirmación a quien la aceptó
+- **Con informe, en revisión o en liquidación** → Seguir el proceso habitual
+
+**Aceptada, sin informe**
+
+```mermaid
+flowchart TD
+    A["Recuperación de la misma avería confirmada"] --> B["Pedir confirmación a quien la aceptó"]
+    B --> C{"¿Confirmó quien la aceptó?"}
+    C -->|No| D["Mantener la orden"]
+    C -->|Sí| E{"¿Coinciden identidad, equipo y muestra?"}
+    E -->|No| D
+    E -->|Sí| F["Cancelar y registrar el motivo"]
+```
+
+Tras la confirmación, AOS vuelve a comprobar la identidad, el equipo afectado y la última muestra. Si la avería se repite o el equipo cambia, no hay cancelación automática. Una orden cancelada no genera gastos de mano de obra pendientes de liquidación.
+
+<a name="ai"></a>
+
+## Si el servicio de IA deja de responder
+
+En WeCom se puede citar una alerta tanto en grupos como en mensajes directos. Si el modelo principal agota el tiempo de espera, alcanza un límite de solicitudes o falla, AOS intenta usar DeepSeek Flash en el tiempo restante. Comprueba el modelo principal cada minuto y vuelve a él cuando se recupera. Se respetan los dictámenes válidos de avería persistente o resultado no concluyente. Los permisos, la verificación de pruebas y las aprobaciones siguen vigentes.
+
+El respaldo cubre las consultas sobre módulos, el reconocimiento de placas, las sugerencias de nombres de ONU y puertos de conmutadores, el análisis de averías y la verificación de la recuperación. En WeCom incluye la interpretación de preguntas, la selección de consultas de solo lectura, las respuestas y la revisión de informes de campo.
 
 <a name="wan"></a>
 

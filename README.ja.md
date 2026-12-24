@@ -9,7 +9,8 @@
 <p align="center">
   <a href="docs/operations.ja.md">障害検知から作業費の精算まで</a> ·
   <a href="docs/projects.ja.md">契約から入金消込まで</a> ·
-  <a href="https://www.cityunion.link/platform/">製品サイト</a>
+  <a href="CHANGELOG.ja.md">更新履歴</a> ·
+  <a href="https://www.cityunion.link/platform/ja/">製品サイト</a>
 </p>
 
 キャンパスで通信障害が起きたとき、運用担当者は影響を受けた回線を、保守班は現場の場所を把握する必要があります。契約更新時には、満了日や納入記録、未収額も必要です。**CityUnion** は専用線、学内ネットワーク、企業ネットワークの保守に関わるこれらの記録をまとめて管理します。
@@ -17,6 +18,12 @@
 ![AOS のスイッチ、VLAN、送受信速度を示す構成図](assets/aos-wall.png)
 
 *回線を選択すると両端のポートを比較できます。事例と画面にはサンプルデータを使用しています。*
+
+## ONU が復旧したら、現地に向かう必要はありますか？
+
+同じ障害の復旧が確認されると、未受諾の作業依頼は自動で取り消され、理由が記録されます。受諾後、作業報告の提出前なら、受諾した本人に確認を求めます。
+
+[取り消しの条件と復旧通知の例を見る →](docs/operations.ja.md#recovery)
 
 ## 主な機能
 
@@ -64,6 +71,8 @@ IAM は利用者と役割を管理します。AOS は管理範囲と作業票、
 | <a href="assets/dispatch.png"><img src="assets/dispatch.png" alt="共通キューの光回線障害" width="220"></a> | <a href="assets/field.png"><img src="assets/field.png" alt="位置情報付きの写真と使用資材" width="220"></a> | <a href="assets/cnl-projects.png"><img src="assets/cnl-projects.png" alt="ミニプログラムの案件一覧" width="220"></a> |
 
 連携済みの WeCom グループでアシスタントにメンションするか、個別チャットでアラートを引用します。AI が文脈から対象を特定し、権限の範囲で計測値と作業票を検索します。同名の機器があれば設置場所や番号を尋ねます。
+
+主モデルが利用できない場合、AOS は DeepSeek Flash に切り替え、復旧後は自動で戻します。照会範囲と承認権限は変わりません。 [切り替えの仕組み →](docs/operations.ja.md#ai)
 
 > **運用担当**　東棟の ONU は何分止まっていた？<br>
 > **アシスタント**　24 分です。09:12 に停止し、09:36 に復旧しました。<br>

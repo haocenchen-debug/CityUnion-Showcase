@@ -9,7 +9,8 @@
 <p align="center">
   <a href="docs/operations.en.md">From alarm to crew settlement</a> ·
   <a href="docs/projects.en.md">From contract to payment</a> ·
-  <a href="https://www.cityunion.link/platform/">Product site</a>
+  <a href="CHANGELOG.en.md">Release notes</a> ·
+  <a href="https://www.cityunion.link/platform/en/">Product site</a>
 </p>
 
 When a campus loses connectivity, the network team needs to identify the affected circuit and the crew needs a repair location. At renewal, the project lead needs the expiry date, delivery records and outstanding balance. **CityUnion** brings these records together for dedicated circuits, campus networks and managed enterprise networks.
@@ -17,6 +18,12 @@ When a campus loses connectivity, the network team needs to identify the affecte
 ![AOS topology with switches, VLANs and traffic rates in both directions](assets/aos-wall.png)
 
 *Select a link to compare its endpoints. The examples and screenshots use sample data.*
+
+## The ONU is back online. Should the crew still go?
+
+Once AOS confirms recovery from the same fault, it cancels unclaimed tickets and records the reason. If a crew member has claimed the job but has yet to report back, AOS asks that person to confirm.
+
+[See the cancellation rules and a sample notification →](docs/operations.en.md#recovery)
 
 ## What each team can do
 
@@ -64,6 +71,8 @@ Start with a contract to see each bill and payment record, or follow a receipt b
 | <a href="assets/dispatch.png"><img src="assets/dispatch.png" alt="Fiber fault in the shared queue" width="220"></a> | <a href="assets/field.png"><img src="assets/field.png" alt="Location-tagged photos and materials" width="220"></a> | <a href="assets/cnl-projects.png"><img src="assets/cnl-projects.png" alt="Sample project list" width="220"></a> |
 
 Mention the assistant in a linked WeCom group or quote an alarm in a private chat. The AI uses context to identify the device and fetch authorized readings and tickets. If names overlap, it asks for a location or ID.
+
+AOS switches to DeepSeek Flash if the primary model is unavailable and switches back on recovery. Access and approval rights stay the same. [How failover works →](docs/operations.en.md#ai)
 
 > **Operator**　How long was the east building’s ONU offline?<br>
 > **Assistant**　24 minutes. It went down at 09:12 and recovered at 09:36.<br>

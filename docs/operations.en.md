@@ -1,6 +1,6 @@
 [简体中文](operations.md) · [繁體中文](operations.zh-TW.md) · **English** · [日本語](operations.ja.md) · [한국어](operations.ko.md) · [Español](operations.es.md) · [Français](operations.fr.md)
 
-[← Overview](../README.en.md)　·　[From contract to payment](projects.en.md)
+[← Overview](../README.en.md)　·　[From contract to payment](projects.en.md)　·　[Release notes](../CHANGELOG.en.md)
 
 # Repairing a campus fiber link
 
@@ -57,6 +57,43 @@ The ONU recovers at 09:36. The crew submits its report at 09:37. AOS checks a fr
 | Only the upstream device is visible, the sample is stale or the target changed | Request manual review. |
 
 The outage lasted **24 minutes**. Verification at 09:38 does not change the recovery time of 09:36.
+
+<a name="recovery"></a>
+
+## Reading a recovery notice
+
+Alerts show the ONU description when available, otherwise the device name. Device events can identify a power outage or loss of optical signal. Signal loss alone cannot establish a fiber break. Inconclusive cases stay open for verification.
+
+For example, the device went offline at 09:12 and recovered at 09:36, an outage of **24 minutes**. If polling first detected the fault at 09:13 and confirmed recovery at 09:38, the polling interval spans **25 minutes**. Without both device events, the outage duration is marked unverified.
+
+## What if service returns before the crew reports back?
+
+- **No ticket yet** → Close the suggestion
+- **Unclaimed** → Cancel, log the reason and notify
+- **Claimed, no report** → Ask the assignee to confirm
+- **Reported, under review or in settlement** → Continue the existing workflow
+
+**Claimed, no report**
+
+```mermaid
+flowchart TD
+    A["Recovery confirmed for the same fault"] --> B["Ask the assignee to confirm"]
+    B --> C{"Assignee confirmed?"}
+    C -->|No| D["Keep the ticket"]
+    C -->|Yes| E{"Identity, device and new sample match?"}
+    E -->|No| D
+    E -->|Yes| F["Cancel and log the reason"]
+```
+
+When the assignee confirms, AOS checks their identity, the affected device and the latest sample again. A recurrence or a replacement device blocks automatic cancellation. Cancelled tickets generate no pending labor charges.
+
+<a name="ai"></a>
+
+## When the AI service is unavailable
+
+In WeCom groups and direct messages, staff can quote an alert and ask follow-up questions. If the primary model times out, hits a rate limit or becomes unavailable, AOS tries DeepSeek Flash within the remaining time. It checks the primary every minute and switches back on recovery. Valid findings such as “fault persists” or “inconclusive” stand. The same access, evidence and approval checks apply.
+
+Fallback covers module Q&A, equipment label recognition, naming suggestions for ONUs and switch ports, fault analysis and recovery checks. In WeCom it also covers intent detection, read-only query selection, replies and review of field reports.
 
 <a name="wan"></a>
 

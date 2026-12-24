@@ -1,6 +1,6 @@
 [简体中文](operations.md) · [繁體中文](operations.zh-TW.md) · [English](operations.en.md) · [日本語](operations.ja.md) · [한국어](operations.ko.md) · [Español](operations.es.md) · **Français**
 
-[← Accueil](../README.fr.md)　·　[Du contrat à l’encaissement](projects.fr.md)
+[← Accueil](../README.fr.md)　·　[Du contrat à l’encaissement](projects.fr.md)　·　[Historique des mises à jour](../CHANGELOG.fr.md)
 
 # Réparer une liaison fibre sur un campus
 
@@ -57,6 +57,43 @@ L’ONU revient en ligne à 09:36 et l’équipe transmet son compte rendu à 09
 | Seule la disponibilité de l’OLT est connue, la mesure est trop ancienne ou la cible a changé | Demander un contrôle manuel. |
 
 La coupure a duré **24 minutes**. Le contrôle a eu lieu à 09:38, mais le service était rétabli à 09:36.
+
+<a name="recovery"></a>
+
+## Lire un avis de rétablissement
+
+L’alerte affiche la description de l’ONU ou, à défaut, le nom de l’équipement. Les événements enregistrés permettent de distinguer une coupure d’alimentation d’une perte de signal optique. Cette dernière ne suffit pas à prouver une rupture de fibre. Faute de preuves, la cause reste à vérifier.
+
+Par exemple, l’équipement indique une coupure à 09:12 et un rétablissement à 09:36, soit **24 minutes** d’interruption. Si la supervision détecte la panne à 09:13 et confirme le rétablissement à 09:38, il s’écoule **25 minutes** entre ces constats. Si l’un des deux événements manque, la durée réelle reste non vérifiée.
+
+## Si le service revient avant la remise du rapport
+
+- **Pas encore créée** → Clore la proposition
+- **Non acceptée** → Annuler, consigner le motif et notifier
+- **Acceptée, sans rapport** → Demander confirmation à la personne qui a accepté
+- **Rapport remis, validation ou règlement en cours** → Poursuivre la procédure habituelle
+
+**Acceptée, sans rapport**
+
+```mermaid
+flowchart TD
+    A["Rétablissement confirmé pour la même panne"] --> B["Demander confirmation à la personne qui a accepté"]
+    B --> C{"Confirmation du responsable ?"}
+    C -->|Non| D["Conserver la mission"]
+    C -->|Oui| E{"Identité, équipement et mesure validés ?"}
+    E -->|Non| D
+    E -->|Oui| F["Annuler et consigner le motif"]
+```
+
+Après confirmation, AOS vérifie à nouveau l’identité de la personne, l’équipement concerné et la dernière mesure. Une récidive ou un changement d’équipement bloque l’annulation automatique. Une mission annulée ne génère pas de frais de main-d’œuvre à régler.
+
+<a name="ai"></a>
+
+## En cas d’indisponibilité du service d’IA
+
+Dans un groupe WeCom ou par message privé, on peut citer une alerte pour poser une question. Si le modèle principal ne répond pas à temps, atteint une limite de requêtes ou tombe en panne, AOS essaie DeepSeek Flash dans le temps restant. Il contrôle le modèle principal chaque minute et le réutilise dès son rétablissement. Un diagnostic valide de panne persistante ou de résultat incertain reste valable. Les droits, le contrôle des preuves et les validations sont inchangés.
+
+Le modèle de secours couvre les questions sur les modules, la lecture des plaques signalétiques, les suggestions de noms pour les ONU et les ports des commutateurs, l’analyse des pannes et les contrôles de rétablissement. Dans WeCom, il interprète les questions, sélectionne les consultations en lecture seule, rédige les réponses et vérifie les rapports d’intervention.
 
 <a name="wan"></a>
 

@@ -9,7 +9,8 @@
 <p align="center">
   <a href="docs/operations.zh-TW.md">從告警到工費</a> ·
   <a href="docs/projects.zh-TW.md">從合約到收款</a> ·
-  <a href="https://www.cityunion.link/platform/">產品官網</a>
+  <a href="CHANGELOG.zh-TW.md">更新紀錄</a> ·
+  <a href="https://www.cityunion.link/platform/zh-hant/">產品官網</a>
 </p>
 
 園區斷網，網管要找出受影響的線路，工隊要知道到哪裡搶修。客戶續約時，專案經理還得查清合約到期日、交付記錄和未收款。**CNL 网联**為專線接入、校園網營運和企業網路維護團隊提供這些工作所需的裝置、工單與專案記錄。
@@ -17,6 +18,12 @@
 ![AOS 監控大螢幕上的交換機、介面、VLAN 和雙向速率](assets/aos-wall.png)
 
 *選中連線可以對照兩端介面。本文及配套截圖均使用示例資料。*
+
+## 光纖終端恢復連線後，維修人員還要出發嗎？
+
+確認同一故障已排除後，系統會自動撤銷尚未接單的工單並記錄原因。若已接單但尚未回報完工，系統會通知接單人本人確認。
+
+[查看撤單條件與通知範例 →](docs/operations.zh-TW.md#recovery)
 
 ## 各模組能做什麼？
 
@@ -64,6 +71,8 @@ flowchart TD
 | <a href="assets/dispatch.png"><img src="assets/dispatch.png" alt="公共工單池中的光路故障" width="220"></a> | <a href="assets/field.png"><img src="assets/field.png" alt="帶定位的現場照片和輔材用量" width="220"></a> | <a href="assets/cnl-projects.png"><img src="assets/cnl-projects.png" alt="小程式專案列表示例" width="220"></a> |
 
 在已綁定的維運群裡 @ 助手，或在企微私聊中引用告警。AI 結合上下文識別裝置和問題，按本人權限查詢取樣與工單。裝置重名時會要求補充地點或編號。
+
+主模型無法使用時，AOS 自動改用 DeepSeek Flash，主模型恢復後切回。切換不影響查詢範圍與審批權限。 [瞭解備援機制 →](docs/operations.zh-TW.md#ai)
 
 > **網管**　東樓光纖數據機離線了多久？<br>
 > **助手**　24 分鐘。09:12 離線，09:36 恢復。<br>

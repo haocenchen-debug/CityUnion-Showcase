@@ -9,6 +9,7 @@
 <p align="center">
   <a href="docs/operations.md">从告警到工费</a> ·
   <a href="docs/projects.md">从合同到收款</a> ·
+  <a href="CHANGELOG.md">更新日志</a> ·
   <a href="https://www.cityunion.link/platform/">产品官网</a>
 </p>
 
@@ -17,6 +18,12 @@
 ![AOS 大屏上的交换机、接口、VLAN 和双向速率](assets/aos-wall.png)
 
 *选中连线可以对照两端接口。本文及配套截图均使用示例数据。*
+
+## 光猫已恢复，工队还要出发吗？
+
+同一故障确认恢复后，未接单的工单自动撤销并记录原因。工队已经接单但还没回单，系统会通知接单人本人确认。
+
+[查看撤单条件和通知示例 →](docs/operations.md#recovery)
 
 ## 各模块能做什么？
 
@@ -64,6 +71,8 @@ flowchart TD
 | <a href="assets/dispatch.png"><img src="assets/dispatch.png" alt="公共工单池中的光路故障" width="220"></a> | <a href="assets/field.png"><img src="assets/field.png" alt="带定位的现场照片和辅材用量" width="220"></a> | <a href="assets/cnl-projects.png"><img src="assets/cnl-projects.png" alt="小程序项目列表示例" width="220"></a> |
 
 在已绑定的运维群里 @ 助手，或在企微私聊中引用告警。AI 结合上下文识别设备和问题，按本人权限查询采样与工单。设备重名时会要求补充地点或编号。
+
+主模型不可用时，AOS 自动改用 DeepSeek Flash，主模型恢复后切回。切换不会改变查询范围和审批权限。 [了解备用通道 →](docs/operations.md#ai)
 
 > **网管**　东楼光猫离线了多久？<br>
 > **助手**　24 分钟。09:12 离线，09:36 恢复。<br>

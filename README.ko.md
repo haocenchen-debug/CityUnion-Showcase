@@ -9,7 +9,8 @@
 <p align="center">
   <a href="docs/operations.ko.md">장애 알림부터 작업비 정산까지</a> ·
   <a href="docs/projects.ko.md">계약부터 수납 처리까지</a> ·
-  <a href="https://www.cityunion.link/platform/">제품 사이트</a>
+  <a href="CHANGELOG.ko.md">업데이트 내역</a> ·
+  <a href="https://www.cityunion.link/platform/ko/">제품 사이트</a>
 </p>
 
 캠퍼스 통신이 끊기면 관제 담당자는 영향받은 회선을, 현장팀은 수리 위치를 찾아야 합니다. 계약을 갱신할 때는 만료일과 개통 기록, 미수금도 확인해야 합니다. **CityUnion**은 전용회선과 캠퍼스망, 기업망을 관리하는 팀이 이 기록을 함께 활용하도록 지원합니다.
@@ -17,6 +18,12 @@
 ![스위치와 VLAN, 송수신 속도를 표시하는 AOS 구성도](assets/aos-wall.png)
 
 *연결선을 선택하면 양쪽 포트를 비교할 수 있습니다. 모든 사례와 화면에는 예시 데이터를 사용했습니다.*
+
+## ONU가 복구돼도 현장에 출동해야 하나요?
+
+같은 장애가 복구된 것으로 확인되면 아직 수락하지 않은 작업은 자동 취소되고 사유가 기록됩니다. 이미 수락했지만 완료 보고 전이라면 수락한 담당자에게 확인을 요청합니다.
+
+[취소 조건과 복구 알림 예시 보기 →](docs/operations.ko.md#recovery)
 
 ## 주요 기능
 
@@ -64,6 +71,8 @@ IAM에서 담당자와 역할을 관리합니다. AOS는 관리 영역과 작업
 | <a href="assets/dispatch.png"><img src="assets/dispatch.png" alt="공용 대기열의 광회선 장애" width="220"></a> | <a href="assets/field.png"><img src="assets/field.png" alt="위치가 기록된 사진과 사용 자재" width="220"></a> | <a href="assets/cnl-projects.png"><img src="assets/cnl-projects.png" alt="미니 프로그램의 프로젝트 목록" width="220"></a> |
 
 연결된 WeCom 운영 그룹에서 도우미를 호출하거나 개인 대화에서 알림을 인용합니다. AI가 대화 맥락에서 장비와 질문을 파악하고 사용자 권한에 맞춰 측정값과 작업 내역을 조회합니다. 이름이 같으면 위치나 번호를 다시 묻습니다.
+
+기본 모델을 사용할 수 없으면 AOS는 DeepSeek Flash로 전환하고, 복구되면 자동으로 돌아옵니다. 조회 범위와 승인 권한은 그대로 유지됩니다. [예비 모델 전환 방식 →](docs/operations.ko.md#ai)
 
 > **관제 담당자**　동관 ONU는 얼마나 끊겼어?<br>
 > **도우미**　24분입니다. 09:12에 끊겨 09:36에 복구됐습니다.<br>

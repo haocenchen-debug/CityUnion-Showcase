@@ -9,7 +9,8 @@
 <p align="center">
   <a href="docs/operations.es.md">De la alarma a la liquidación del trabajo</a> ·
   <a href="docs/projects.es.md">Del contrato al cobro</a> ·
-  <a href="https://www.cityunion.link/platform/">Sitio del producto</a>
+  <a href="CHANGELOG.es.md">Historial de cambios</a> ·
+  <a href="https://www.cityunion.link/platform/es/">Sitio del producto</a>
 </p>
 
 Cuando un campus pierde la conexión, el operador necesita identificar el circuito afectado y la cuadrilla debe saber dónde intervenir. Al renovar el contrato, el responsable del proyecto necesita la fecha de vencimiento, las actas de entrega y el saldo pendiente. **CityUnion** reúne estos registros para equipos que gestionan líneas dedicadas, redes de campus y redes empresariales.
@@ -17,6 +18,12 @@ Cuando un campus pierde la conexión, el operador necesita identificar el circui
 ![Topología de AOS con conmutadores, VLAN y tasas de tráfico en ambos sentidos](assets/aos-wall.png)
 
 *Al seleccionar un enlace se comparan sus extremos. Tanto los casos como las capturas usan datos de ejemplo.*
+
+## La ONU vuelve a estar en línea. ¿Debe desplazarse la cuadrilla?
+
+Cuando se confirma la recuperación de la misma avería, AOS cancela las órdenes aún no aceptadas y registra el motivo. Si alguien ya aceptó la orden pero aún no entregó el informe, AOS pide su confirmación.
+
+[Ver las condiciones de cancelación y un ejemplo de aviso →](docs/operations.es.md#recovery)
 
 ## Funciones por área
 
@@ -64,6 +71,8 @@ Desde un contrato se puede consultar cada periodo y sus justificantes. También 
 | <a href="assets/dispatch.png"><img src="assets/dispatch.png" alt="Avería de fibra en la cola común" width="220"></a> | <a href="assets/field.png"><img src="assets/field.png" alt="Fotos geolocalizadas y materiales" width="220"></a> | <a href="assets/cnl-projects.png"><img src="assets/cnl-projects.png" alt="Lista de proyectos en el miniprograma" width="220"></a> |
 
 Menciona al asistente en un grupo de WeCom vinculado o cita una alarma en privado. La IA interpreta el contexto y busca mediciones y órdenes según tus permisos. Si varios equipos comparten nombre, pide una ubicación o un identificador.
+
+AOS usa DeepSeek Flash cuando el modelo principal no está disponible y vuelve al principal cuando se recupera. Los permisos de consulta y aprobación se mantienen. [Cómo funciona el respaldo →](docs/operations.es.md#ai)
 
 > **Operador**　¿Cuánto tiempo estuvo desconectada la ONU del edificio este?<br>
 > **Asistente**　24 minutos. Perdió la conexión a las 09:12 y la recuperó a las 09:36.<br>
