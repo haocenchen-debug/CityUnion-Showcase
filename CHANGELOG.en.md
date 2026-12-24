@@ -18,6 +18,8 @@ AOS supports Claude, OpenAI and DeepSeek. Administrators can select primary and 
 
 Paste a trusted New API configuration to complete the chat endpoint and load the model list. Selecting a model saves a new connection without changing existing primary or backup assignments.
 
+By default, AI reviews events such as simultaneous optical signal loss or repeated disconnections. Unchanged evidence for the same object does not trigger another request. Administrators can set the review scope, cooldown and daily token limit. Each request shows the device, interface, trigger and finding.
+
 Check the full HTTPS endpoint to see its status and latency without sending a key. Search the provider’s model list and send a short test request to verify model access. Complete settings save automatically. Incomplete new connections stay on the current page.
 
 ### [AOS · Alerts and tickets](docs/operations.en.md#recovery)

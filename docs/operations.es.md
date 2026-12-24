@@ -95,6 +95,8 @@ AOS admite Claude, OpenAI y DeepSeek. Los administradores pueden elegir un model
 
 Pega una configuración de New API de confianza para completar la dirección del chat y obtener la lista de modelos. Al seleccionar un modelo se guarda una conexión nueva sin cambiar las asignaciones principales ni las de respaldo.
 
+La IA interviene por defecto ante pérdidas simultáneas de señal óptica o desconexiones repetidas. Si los indicios del mismo elemento no cambian, no se repite la consulta. El administrador puede ajustar el alcance, el tiempo de espera y el límite diario de tokens. Cada registro muestra el equipo, la interfaz, el motivo y la conclusión.
+
 Comprueba la dirección HTTPS completa para ver el estado y la latencia sin enviar la clave. Busca un modelo en la lista del proveedor y envía una solicitud breve para verificar el acceso. La configuración se guarda al completarla. Los datos pendientes se conservan solo en la página actual.
 
 AOS guarda las API principal y de respaldo, los modelos y el nivel de razonamiento al seleccionarlos. Los administradores pueden consultar las solicitudes y el consumo de tokens de los últimos 30 días por módulo y finalidad.

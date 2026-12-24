@@ -95,6 +95,8 @@ AOS prend en charge Claude, OpenAI et DeepSeek. Les administrateurs choisissent 
 
 Collez une configuration New API de confiance pour compléter l’adresse de discussion et charger la liste des modèles. Le choix du modèle enregistre une nouvelle connexion sans modifier les affectations principales ni celles de secours.
 
+Par défaut, l’IA intervient en cas de pertes simultanées du signal optique ou de déconnexions répétées. Si les indices restent identiques pour un même élément, aucune nouvelle requête n’est envoyée. Les administrateurs règlent le périmètre, le délai et le plafond quotidien de jetons. Chaque requête indique l’équipement, l’interface, le motif et le diagnostic.
+
 Testez l’adresse HTTPS complète pour vérifier la réponse et la latence sans envoyer de clé. Recherchez un modèle dans la liste du fournisseur et envoyez une courte requête pour vérifier vos droits. Les réglages complets sont enregistrés automatiquement. Les brouillons restent sur la page en cours.
 
 AOS enregistre les API principale et de secours, les modèles et le niveau de raisonnement dès leur sélection. Les administrateurs peuvent consulter les appels et les jetons consommés sur 30 jours par module et par usage.
