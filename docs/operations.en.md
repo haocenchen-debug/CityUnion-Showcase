@@ -91,7 +91,11 @@ When the assignee confirms, AOS checks their identity, the affected device and t
 
 ## When the AI service is unavailable
 
-In WeCom groups and direct messages, staff can quote an alert and ask follow-up questions. If the primary model times out, hits a rate limit or becomes unavailable, AOS tries DeepSeek Flash within the remaining time. It checks the primary every minute and switches back on recovery. Valid findings such as “fault persists” or “inconclusive” stand. The same access, evidence and approval checks apply.
+AOS supports Claude, OpenAI and DeepSeek. Administrators can select primary and backup models for each task, with separate settings for WeCom groups and direct messages.
+
+When you add an API, AOS retrieves the provider’s model list. Search for a model and send a short test request to check the result and latency before saving. Select which tasks may use the API, then assign it as primary or backup. Tests leave live routing unchanged.
+
+For example, DeepSeek Flash can back up ticket recovery checks. If the primary service fails, AOS tries the backup within the remaining request time, checks the primary every minute and switches back on recovery. Administrators can review failure counts and switch history. Access, evidence and approval requirements stay the same.
 
 Fallback covers module Q&A, equipment label recognition, naming suggestions for ONUs and switch ports, fault analysis and recovery checks. In WeCom it also covers intent detection, read-only query selection, replies and review of field reports.
 

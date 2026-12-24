@@ -6,6 +6,12 @@
 
 ## 2026-12-25
 
+### [AOS · Choose AI models by task](docs/operations.en.md#ai)
+
+AOS supports Claude, OpenAI and DeepSeek. Administrators can select primary and backup models for each task, with separate settings for WeCom groups and direct messages.
+
+When you add an API, AOS retrieves the provider’s model list. Search for a model and send a short test request to check the result and latency before saving. Select which tasks may use the API, then assign it as primary or backup. Tests leave live routing unchanged.
+
 ### [AOS · Alerts and tickets](docs/operations.en.md#recovery)
 
 Alerts show the ONU description when available, otherwise the device name. Device events can identify a power outage or loss of optical signal. Signal loss alone cannot establish a fiber break. Inconclusive cases stay open for verification.

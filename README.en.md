@@ -72,7 +72,7 @@ Start with a contract to see each bill and payment record, or follow a receipt b
 
 Mention the assistant in a linked WeCom group or quote an alarm in a private chat. The AI uses context to identify the device and fetch authorized readings and tickets. If names overlap, it asks for a location or ID.
 
-AOS switches to DeepSeek Flash if the primary model is unavailable and switches back on recovery. Access and approval rights stay the same. [How failover works →](docs/operations.en.md#ai)
+AOS supports Claude, OpenAI and DeepSeek. Administrators can select primary and backup models for each task, with separate settings for WeCom groups and direct messages. [How failover works →](docs/operations.en.md#ai)
 
 > **Operator**　How long was the east building’s ONU offline?<br>
 > **Assistant**　24 minutes. It went down at 09:12 and recovered at 09:36.<br>

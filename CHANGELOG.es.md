@@ -6,6 +6,12 @@
 
 ## 2026-12-25
 
+### [AOS · Elegir modelos de IA por tarea](docs/operations.es.md#ai)
+
+AOS admite Claude, OpenAI y DeepSeek. Los administradores pueden elegir un modelo principal y otro de respaldo para cada tarea y configurar por separado los grupos y los mensajes directos de WeCom.
+
+Al añadir una API, AOS obtiene la lista de modelos del proveedor. Busca un modelo y envía una solicitud breve de prueba para comprobar el resultado y la latencia antes de guardar. Elige las tareas autorizadas y asigna la API como principal o de respaldo. La prueba no cambia la configuración activa.
+
 ### [AOS · Alertas y órdenes de trabajo](docs/operations.es.md#recovery)
 
 La alerta muestra la descripción de la ONU o, si falta, el nombre del equipo. Los eventos del dispositivo permiten distinguir un corte de alimentación de una pérdida de señal óptica. La pérdida de señal por sí sola no demuestra una rotura de fibra. Si faltan pruebas, la causa queda pendiente de comprobación.

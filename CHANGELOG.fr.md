@@ -6,6 +6,12 @@
 
 ## 2026-12-25
 
+### [AOS · Choisir les modèles d’IA par tâche](docs/operations.fr.md#ai)
+
+AOS prend en charge Claude, OpenAI et DeepSeek. Les administrateurs choisissent un modèle principal et un modèle de secours par tâche. Les groupes et les messages directs WeCom disposent de réglages distincts.
+
+Lors de l’ajout d’une API, AOS récupère la liste des modèles du fournisseur. Recherchez un modèle et lancez un bref essai pour vérifier le résultat et la latence avant d’enregistrer. Sélectionnez les tâches autorisées puis affectez l’API au rôle principal ou de secours. L’essai ne modifie pas les réglages actifs.
+
 ### [AOS · Alertes et interventions](docs/operations.fr.md#recovery)
 
 L’alerte affiche la description de l’ONU ou, à défaut, le nom de l’équipement. Les événements enregistrés permettent de distinguer une coupure d’alimentation d’une perte de signal optique. Cette dernière ne suffit pas à prouver une rupture de fibre. Faute de preuves, la cause reste à vérifier.

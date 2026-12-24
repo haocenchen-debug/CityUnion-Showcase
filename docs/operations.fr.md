@@ -91,7 +91,11 @@ Après confirmation, AOS vérifie à nouveau l’identité de la personne, l’�
 
 ## En cas d’indisponibilité du service d’IA
 
-Dans un groupe WeCom ou par message privé, on peut citer une alerte pour poser une question. Si le modèle principal ne répond pas à temps, atteint une limite de requêtes ou tombe en panne, AOS essaie DeepSeek Flash dans le temps restant. Il contrôle le modèle principal chaque minute et le réutilise dès son rétablissement. Un diagnostic valide de panne persistante ou de résultat incertain reste valable. Les droits, le contrôle des preuves et les validations sont inchangés.
+AOS prend en charge Claude, OpenAI et DeepSeek. Les administrateurs choisissent un modèle principal et un modèle de secours par tâche. Les groupes et les messages directs WeCom disposent de réglages distincts.
+
+Lors de l’ajout d’une API, AOS récupère la liste des modèles du fournisseur. Recherchez un modèle et lancez un bref essai pour vérifier le résultat et la latence avant d’enregistrer. Sélectionnez les tâches autorisées puis affectez l’API au rôle principal ou de secours. L’essai ne modifie pas les réglages actifs.
+
+Par exemple, DeepSeek Flash peut prendre le relais pour vérifier le rétablissement du service associé à un ticket. En cas de panne, AOS essaie le modèle de secours dans le temps restant, vérifie le service principal chaque minute et y revient dès son rétablissement. Le nombre d’échecs et l’historique des bascules sont consultables. Les accès, les preuves requises et les droits de validation restent inchangés.
 
 Le modèle de secours couvre les questions sur les modules, la lecture des plaques signalétiques, les suggestions de noms pour les ONU et les ports des commutateurs, l’analyse des pannes et les contrôles de rétablissement. Dans WeCom, il interprète les questions, sélectionne les consultations en lecture seule, rédige les réponses et vérifie les rapports d’intervention.
 

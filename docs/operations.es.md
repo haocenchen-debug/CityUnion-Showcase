@@ -91,7 +91,11 @@ Tras la confirmación, AOS vuelve a comprobar la identidad, el equipo afectado y
 
 ## Si el servicio de IA deja de responder
 
-En WeCom se puede citar una alerta tanto en grupos como en mensajes directos. Si el modelo principal agota el tiempo de espera, alcanza un límite de solicitudes o falla, AOS intenta usar DeepSeek Flash en el tiempo restante. Comprueba el modelo principal cada minuto y vuelve a él cuando se recupera. Se respetan los dictámenes válidos de avería persistente o resultado no concluyente. Los permisos, la verificación de pruebas y las aprobaciones siguen vigentes.
+AOS admite Claude, OpenAI y DeepSeek. Los administradores pueden elegir un modelo principal y otro de respaldo para cada tarea y configurar por separado los grupos y los mensajes directos de WeCom.
+
+Al añadir una API, AOS obtiene la lista de modelos del proveedor. Busca un modelo y envía una solicitud breve de prueba para comprobar el resultado y la latencia antes de guardar. Elige las tareas autorizadas y asigna la API como principal o de respaldo. La prueba no cambia la configuración activa.
+
+Por ejemplo, DeepSeek Flash puede servir de respaldo al verificar la recuperación de una incidencia. Si falla el servicio principal, AOS prueba el respaldo dentro del tiempo restante, comprueba el principal cada minuto y vuelve a él cuando se recupera. Se pueden consultar el número de fallos y el historial de cambios. Se mantienen los permisos y los requisitos de evidencia y aprobación.
 
 El respaldo cubre las consultas sobre módulos, el reconocimiento de placas, las sugerencias de nombres de ONU y puertos de conmutadores, el análisis de averías y la verificación de la recuperación. En WeCom incluye la interpretación de preguntas, la selección de consultas de solo lectura, las respuestas y la revisión de informes de campo.
 

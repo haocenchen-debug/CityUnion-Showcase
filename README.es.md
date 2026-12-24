@@ -72,7 +72,7 @@ Desde un contrato se puede consultar cada periodo y sus justificantes. También 
 
 Menciona al asistente en un grupo de WeCom vinculado o cita una alarma en privado. La IA interpreta el contexto y busca mediciones y órdenes según tus permisos. Si varios equipos comparten nombre, pide una ubicación o un identificador.
 
-AOS usa DeepSeek Flash cuando el modelo principal no está disponible y vuelve al principal cuando se recupera. Los permisos de consulta y aprobación se mantienen. [Cómo funciona el respaldo →](docs/operations.es.md#ai)
+AOS admite Claude, OpenAI y DeepSeek. Los administradores pueden elegir un modelo principal y otro de respaldo para cada tarea y configurar por separado los grupos y los mensajes directos de WeCom. [Cómo funciona el respaldo →](docs/operations.es.md#ai)
 
 > **Operador**　¿Cuánto tiempo estuvo desconectada la ONU del edificio este?<br>
 > **Asistente**　24 minutos. Perdió la conexión a las 09:12 y la recuperó a las 09:36.<br>
