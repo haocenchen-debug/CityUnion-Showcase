@@ -54,6 +54,8 @@ IAM gère les personnes et les rôles. AOS contrôle le domaine et le ticket. PM
 
 Le terminal optique du bâtiment Est se déconnecte, mais l’OLT en amont répond toujours. Un administrateur confirme le ticket. L’équipe transmet ses photos et les quantités utilisées. AOS contrôle de nouveau **le terminal concerné** avant la clôture automatique. Les frais admissibles restent en attente de règlement. Le service financier effectue le paiement séparément.
 
+WeCom regroupe les nouvelles alertes jaunes chaque jour à 09:00, heure de Pékin. Les interruptions de liaison et les rétablissements restent signalés immédiatement.
+
 [**Critères de clôture, de reprise et de contrôle manuel →**](docs/operations.fr.md)
 
 ## Du contrat à l’encaissement

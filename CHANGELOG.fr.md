@@ -4,6 +4,12 @@
 
 # CityUnion · Nouveautés du produit
 
+## 2026-12-28
+
+### [AOS · Récapitulatif quotidien des alertes jaunes dans WeCom](docs/operations.fr.md#daily-warnings)
+
+WeCom regroupe les alertes jaunes chaque jour à 09:00, heure de Pékin. Le récapitulatif fusionne les alertes répétées sur une même liaison et indique de quel côté la puissance optique reçue est faible.
+
 ## 2026-12-25
 
 ### [AOS · Enregistrement automatique et suivi des appels](docs/operations.fr.md#ai)

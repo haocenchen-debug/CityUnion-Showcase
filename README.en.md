@@ -54,6 +54,8 @@ This diagram shows responsibilities. IAM maintains identities and roles. AOS che
 
 The east building’s optical network unit goes offline while the upstream OLT stays reachable. An administrator confirms the ticket. The crew submits photos and materials used. AOS checks **the affected unit** again before closing the ticket automatically. Eligible work creates a pending settlement. Finance handles payment separately.
 
+WeCom groups get a daily digest of new yellow warnings at 09:00 Beijing time. Link outages and recoveries are reported immediately.
+
 [**See when to close, send back or review a ticket →**](docs/operations.en.md)
 
 ## From contract to payment

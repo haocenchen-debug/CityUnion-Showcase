@@ -54,6 +54,8 @@ IAM gestiona identidades y roles. AOS comprueba el ámbito de gestión y la orde
 
 La unidad óptica del edificio este pierde la conexión, pero la OLT sigue respondiendo. Un administrador confirma la orden y la cuadrilla entrega fotos y cantidades de material. AOS vuelve a consultar **la unidad afectada** y cierra la orden si se cumplen los criterios de recuperación. Los trabajos elegibles quedan pendientes de liquidación. Finanzas tramita el pago aparte.
 
+WeCom envía un resumen diario de los nuevos avisos amarillos a las 09:00, hora de Pekín. Los cortes de enlace y las recuperaciones se notifican de inmediato.
+
 [**Cuándo cerrar, devolver o revisar una orden →**](docs/operations.es.md)
 
 ## Del contrato al cobro

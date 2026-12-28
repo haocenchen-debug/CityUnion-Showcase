@@ -4,6 +4,12 @@
 
 # CityUnion · 產品更新
 
+## 2026-12-28
+
+### [AOS · 企業微信黃色預警日報](docs/operations.zh-TW.md#daily-warnings)
+
+黃色預警改為每天於北京時間 09:00 彙整發送。同一線路的重複預警合併顯示，弱光預警標明接收端。
+
 ## 2026-12-25
 
 ### [AOS · 自動儲存與呼叫監控](docs/operations.zh-TW.md#ai)

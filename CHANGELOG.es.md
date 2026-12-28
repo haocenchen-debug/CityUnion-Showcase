@@ -4,6 +4,12 @@
 
 # CityUnion · Novedades del producto
 
+## 2026-12-28
+
+### [AOS · Resumen diario de avisos amarillos en WeCom](docs/operations.es.md#daily-warnings)
+
+WeCom agrupa los avisos amarillos cada día a las 09:00, hora de Pekín. El resumen reúne los avisos repetidos del mismo enlace e identifica el extremo que recibió la señal óptica débil.
+
 ## 2026-12-25
 
 ### [AOS · Guardado automático y seguimiento del uso](docs/operations.es.md#ai)
