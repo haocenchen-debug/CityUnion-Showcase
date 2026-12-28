@@ -14,6 +14,11 @@ WeCom agrupa los avisos amarillos cada día a las 09:00, hora de Pekín. El resu
 
 ### En producción
 
+- **PMS · Vista del contrato** Un clic en el contrato abre la vista general. Un clic en una rama la expande o la contrae. Haga doble clic para abrir los detalles a la derecha. En el último nivel basta un clic. En el móvil, los detalles ocupan toda la pantalla.
+- **PMS · Vista previa de adjuntos** Los PDF nuevos se convierten en imágenes en segundo plano, empezando por la primera página. Los anteriores se convierten al abrir la vista previa por primera vez y las imágenes se reutilizan. Se conservan los originales y los permisos.
+- **PMS · Conexión de varios equipos** Elija un puerto por equipo. Si comparten línea, cada equipo a partir del segundo puede usar la conexión del anterior. Puede completar los puertos pendientes más tarde. Todos los equipos se vinculan a la vez cuando se completa la selección.
+- **PMS · Localización del módem óptico** La IP completa permite buscar coincidencias exactas. La MAC del módem permite comprobar la OLT, el puerto PON y el número de ONU. Solo se preselecciona el puerto si hay un único equipo y una sola ubicación válida.
+- **PMS · Proyectos y contratos** Los proyectos se agrupan por responsable. El grupo del proyecto más reciente va primero y los proyectos sin responsable visible van al final. Si se repite un teléfono, se indica qué campo corregir. Los contratos mensuales admiten de 1 a 18 meses. Los proyectos sin conexión a la red mantienen la facturación y el historial de equipos.
 - **AOS · Avisos de recuperación** La duración aparece primero, seguida del fallo original y las horas de detección y recuperación. Solo se indican los puertos confirmados. Las duraciones basadas en sondeos se marcan como estimadas.
 - **PMS · Fichas de proyecto** La parte superior se colorea por responsable y la central por número de proyecto. Los colores se mantienen al volver. La sección de vinculación del cliente con WeChat conserva el fondo claro.
 - **AOS y diagnóstico** Ni el número de alarmas, ni registros antiguos, ni una sola ONU desconectada bastan para declarar una avería general. Solo se notifican problemas concretos. La recuperación exige verificar gestión, enlaces y alarmas.
@@ -22,6 +27,7 @@ WeCom agrupa los avisos amarillos cada día a las 09:00, hora de Pekín. El resu
 
 ### Versiones de desarrollo del miniprograma
 
+- **Miniprograma v1.0.10** El personal puede consultar sus tareas asignadas y gestionar altas, cargos, facturas y cobros desde la vista del contrato. Puede elegir puertos por equipo y previsualizar cada página del PDF. Los períodos del mismo año aparecen por separado. Solo se ha subido la versión de desarrollo.
 - **Miniprograma v1.0.9** Las fichas del personal usan los colores de la web. Toque el número o sus últimas cifras para copiarlo entero. Los pendientes, completados, archivados y resultados de búsqueda se agrupan por responsable antes de paginar. El grupo del proyecto más reciente aparece primero y los proyectos sin responsable visible al final.
 
 ## 2026-12-27

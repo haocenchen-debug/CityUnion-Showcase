@@ -14,6 +14,11 @@ WeCom regroupe les alertes jaunes chaque jour à 09:00, heure de Pékin. Le réc
 
 ### En production
 
+- **PMS · Vue du contrat** Un clic sur le contrat ouvre la vue d’ensemble. Un clic sur une branche la déplie ou la replie. Un double-clic ouvre les détails à droite. Au dernier niveau, un clic suffit. Sur mobile, les détails occupent tout l’écran.
+- **PMS · Aperçu des pièces jointes** Les nouveaux PDF sont convertis en images en arrière-plan, en commençant par la première page. Les anciens fichiers sont convertis au premier aperçu et les images sont réutilisées. Les originaux et les droits d’accès restent inchangés.
+- **PMS · Raccordement de plusieurs équipements** Choisissez un port par équipement. Si plusieurs équipements partagent une ligne, chacun peut reprendre le raccordement du précédent à partir du deuxième. Vous pouvez compléter les ports manquants plus tard. Les équipements sont associés en une seule fois quand tous les choix sont faits.
+- **PMS · Localisation du modem optique** Une adresse IP complète limite la recherche aux correspondances exactes. L’adresse MAC du modem permet de vérifier l’OLT, le port PON et le numéro de l’ONU. Le port est présélectionné uniquement pour un seul équipement avec un seul emplacement admissible.
+- **PMS · Projets et contrats** Les projets sont regroupés par responsable. Le groupe du projet le plus récent vient en tête et les projets sans responsable visible en dernier. Si un numéro de téléphone est en double, le champ à corriger est indiqué. La durée des contrats mensuels va de 1 à 18 mois. Les projets sans accès au réseau conservent leur facturation et l’historique des équipements.
 - **AOS · Avis de rétablissement** La durée figure en premier, suivie du défaut initial et des heures de détection et de rétablissement. Seuls les ports confirmés sont indiqués. Les durées tirées des seuls relevés sont signalées comme estimations.
 - **PMS · Fiches de projet** Sur le web, la couleur du haut dépend du responsable et celle du centre du numéro de projet. Elles restent stables au retour. La zone de liaison WeChat du client conserve un fond clair.
 - **AOS · Diagnostic** Le nombre d’alarmes, d’anciens journaux ou un seul ONU hors ligne ne suffisent pas à conclure à une panne générale. Seuls les incidents précis sont signalés au groupe. Le rétablissement exige de nouveaux contrôles de la gestion, des liaisons montantes et des alarmes.
@@ -22,6 +27,7 @@ WeCom regroupe les alertes jaunes chaque jour à 09:00, heure de Pékin. Le réc
 
 ### Versions de développement du mini-programme
 
+- **Mini-programme v1.0.10** Le personnel peut consulter ses tâches et gérer la mise en service, les échéances, les factures et les encaissements depuis la vue du contrat. Il peut choisir les ports par équipement et prévisualiser le PDF page par page. Les périodes de la même année apparaissent séparément. Seule la version de développement a été envoyée.
 - **Mini-programme v1.0.9** Les fiches du personnel reprennent les couleurs du site. Touchez le numéro ou ses derniers chiffres pour le copier en entier. Les projets en attente, terminés, archivés et les résultats de recherche sont regroupés par responsable avant pagination. Le groupe du projet le plus récent vient en tête et les projets sans responsable visible en dernier.
 
 ## 2026-12-27

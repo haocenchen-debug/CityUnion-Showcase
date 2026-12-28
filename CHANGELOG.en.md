@@ -14,6 +14,11 @@ WeCom now groups yellow warnings at 09:00 Beijing time each day. The digest comb
 
 ### In production
 
+- **PMS contract overview** Click a contract to open its overview. Click a branch to expand or collapse it. Double-click a card to open details on the right, or click once on a final item to act on it. Details fill the screen on mobile.
+- **PMS attachment previews** New PDFs are converted to images in the background, starting with the first page. Older files are converted on first preview and cached for reuse. Originals and access rights stay unchanged.
+- **PMS device handover** Choose a port for each device. Devices sharing a line can use the preceding device’s connection. Fill in missing ports later. The system links the devices together once all selections are complete.
+- **PMS optical modem lookup** A full IP address returns exact matches. Enter the modem’s MAC to check the OLT, PON port and ONU number. PMS preselects a port only for a single device with one eligible match.
+- **PMS projects and contracts** Projects are grouped by owner, with the newest project’s group first and projects without a visible owner last. Phone conflicts identify the field to correct. Monthly terms range from 1 to 18 months. Projects without network access retain billing and device history.
 - **AOS recovery notices** Duration comes first, followed by the original fault, first detection and recovery times. Only confirmed ports are listed. Durations based on polling alone are marked as estimates.
 - **PMS project cards** Web cards use the owner’s color at the top and a stable project color in the middle. Colors persist on return. The customer WeChat section keeps its light background.
 - **AOS fault assessment** Alarm counts, old logs and a single offline ONU cannot establish a device-wide failure. Only specific problems reach the group. Recovery requires fresh management, uplink and alarm checks.
@@ -22,6 +27,7 @@ WeCom now groups yellow warnings at 09:00 Beijing time each day. The digest comb
 
 ### Mini program development builds
 
+- **Mini program v1.0.10** Staff can find assigned work in My Tasks and handle activation, billing, invoicing and payments from the contract overview. The app supports per-device port selection and PDF page previews. Billing periods in the same year appear separately. Development build only.
 - **Mini program v1.0.9** Staff project cards use the web colors. Tap the ID or its last digits to copy the full ID. Pending, completed, archived and search views group by owner before pagination. The newest project’s group appears first and projects without a visible owner come last.
 
 ## 2026-12-27
