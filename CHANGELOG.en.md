@@ -4,6 +4,12 @@
 
 # CityUnion · Product updates
 
+## 2026-12-28
+
+### [AOS · Daily WeCom digest for yellow warnings](docs/operations.en.md#daily-warnings)
+
+WeCom now groups yellow warnings at 09:00 Beijing time each day. The digest combines repeat warnings on the same link and identifies which end received a weak optical signal.
+
 ## 2026-12-25
 
 ### [AOS · Autosave and usage monitoring](docs/operations.en.md#ai)

@@ -22,6 +22,14 @@ Busca la entrega por cliente, número de contrato, identificador de circuito o I
 
 **Potencia recibida y atenuación.** En el mismo sentido e intervalo, transmitir a +2 dBm y recibir a −22 dBm implica una pérdida de 24 dB. La recepción por sí sola se puede contrastar con un umbral, pero no permite calcular la pérdida de todo el enlace.
 
+<a name="daily-warnings"></a>
+
+## ¿Qué avisos incluye el resumen de WeCom?
+
+A las 09:00, hora de Pekín, AOS envía un único resumen al grupo de operaciones solo si hay nuevos avisos amarillos. Cada tipo de aviso aparece una vez por equipo y enlace, con la última medición válida.
+
+Los avisos de baja potencia óptica indican si la señal débil se recibió en la ONU o en la OLT y distinguen el valor de referencia del umbral del equipo. Las alertas rojas, los cortes de alimentación y de enlace, las actualizaciones sobre la causa y los avisos de recuperación se siguen enviando de inmediato.
+
 ## De la alarma al trabajo de campo
 
 El administrador cita la alarma y confirma la orden. AOS verifica que la incidencia siga activa y evita duplicados. El coordinador puede asignar la tarea o dejar que una cuadrilla autorizada la tome de la cola común.

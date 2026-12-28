@@ -22,6 +22,14 @@ Retrouvez le point de livraison par client, numéro de contrat, référence de l
 
 **Puissance reçue et atténuation.** Dans le même sens et sur le même intervalle, une émission à +2 dBm et une réception à −22 dBm donnent une perte de 24 dB. La réception seule peut se comparer à un seuil, mais ne suffit pas à calculer la perte totale.
 
+<a name="daily-warnings"></a>
+
+## Quelles alertes figurent dans le récapitulatif WeCom ?
+
+À 09:00, heure de Pékin, AOS envoie un seul récapitulatif au groupe d’exploitation si de nouvelles alertes jaunes ont été émises. Pour chaque équipement et chaque liaison, les alertes de même type apparaissent une seule fois avec la dernière mesure valide.
+
+En cas de faible puissance optique, le message précise le côté concerné (ONU ou OLT) et distingue la valeur de référence du seuil de l’équipement. Les alertes rouges, les coupures de courant, les interruptions de liaison, les précisions sur la cause et les avis de rétablissement restent transmis immédiatement.
+
 ## De l’alerte au terrain
 
 L’administrateur cite l’alerte et confirme la création du ticket. AOS vérifie que l’alerte est toujours active et évite les doublons. Le responsable affecte une équipe ou laisse les intervenants habilités prendre la mission dans la file commune.

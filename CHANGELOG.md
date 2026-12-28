@@ -4,6 +4,12 @@
 
 # CityUnion · 产品更新
 
+## 2026-12-28
+
+### [AOS · 企业微信黄色预警日报](docs/operations.md#daily-warnings)
+
+每天 09:00（北京时间）发送一条黄色预警汇总。同一线路的同类预警只列一次，弱光预警标明收光端。
+
 ## 2026-12-25
 
 ### [AOS · 自动保存与调用监控](docs/operations.md#ai)

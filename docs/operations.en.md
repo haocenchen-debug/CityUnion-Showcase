@@ -22,6 +22,14 @@ Look up a handoff by customer, contract number, circuit ID or IP address. When m
 
 **Receive power and loss** For the same direction and interval, +2 dBm transmitted and −22 dBm received imply 24 dB of loss. A receive reading alone can be compared with a threshold but cannot establish end-to-end loss.
 
+<a name="daily-warnings"></a>
+
+## Which warnings go into the WeCom digest?
+
+At 09:00 Beijing time, AOS sends the operations group one digest if there are new yellow warnings. It lists each warning type once per device and link, with the latest valid reading.
+
+Low optical power warnings identify the receiving end (ONU or OLT) and distinguish the screening reference from the device threshold. Red alerts, power losses, link outages, updates on the cause and recovery notices still go out immediately.
+
 ## From alarm to field work
 
 An administrator quotes the alarm and confirms ticket creation. AOS rechecks the alarm and avoids duplicate tickets. Dispatchers can assign a crew or let eligible staff claim a job from the shared queue.

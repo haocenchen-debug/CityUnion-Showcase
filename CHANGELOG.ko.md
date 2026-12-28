@@ -4,6 +4,12 @@
 
 # CityUnion · 제품 업데이트
 
+## 2026-12-28
+
+### [AOS · WeCom 황색 경보 일일 요약](docs/operations.ko.md#daily-warnings)
+
+매일 베이징 시간 09:00에 황색 경보를 모아 보냅니다. 같은 회선의 중복 경보를 합치고 수신 광파워이 낮은 쪽을 표시합니다.
+
 ## 2026-12-25
 
 ### [AOS · 자동 저장 및 호출 모니터링](docs/operations.ko.md#ai)

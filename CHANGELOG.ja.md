@@ -4,6 +4,12 @@
 
 # CityUnion · 製品の更新情報
 
+## 2026-12-28
+
+### [AOS · WeCom で黄色警告を毎日まとめて通知](docs/operations.ja.md#daily-warnings)
+
+毎日北京時間 09:00 に黄色警告をまとめます。同じ回線の重複警告は 1 件にまとめ、受光レベルが低い側を明記します。
+
 ## 2026-12-25
 
 ### [AOS · 自動保存と利用状況の確認](docs/operations.ja.md#ai)
